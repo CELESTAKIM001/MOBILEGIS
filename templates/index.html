@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14532d">
+<title>{{ campus.name }}</title>
+<link rel="icon" href="{{ url_for('static', filename='icons/favicon.ico') }}" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='icons/favicon-32.png') }}">
+<link rel="apple-touch-icon" href="{{ url_for('static', filename='icons/apple-touch-icon.png') }}">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DeKUT Map">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=3">
+</head>
+<body>
+<div id="map" aria-label="Campus map"></div>
+
+<header id="top">
+  <div class="search">
+    <svg viewBox="0 0 24 24" class="ic"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <input id="q" type="search" placeholder="Search {{ campus.short }}" autocomplete="off" enterkeyhint="search" aria-label="Search places">
+    <button id="qx" class="icon-btn" hidden aria-label="Clear"><svg viewBox="0 0 24 24" class="ic"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <ul id="results" hidden></ul>
+</header>
+
+<div id="fabs">
+  <button id="locate" class="fab" aria-label="My location"><svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
+  <button id="info" class="fab" aria-label="About"><svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></button>
+</div>
+
+<section id="about" hidden aria-label="About">
+  <button class="icon-btn x" id="aboutx" aria-label="Close"><svg viewBox="0 0 24 24" class="ic"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <img src="{{ url_for('static', filename='icons/crest.png') }}" alt="Dedan Kimathi University of Technology crest" width="260">
+  <h2>{{ campus.name }}</h2>
+  <p class="by">Created by</p>
+  <ul class="names">{% for n in creators %}<li>{{ n }}</li>{% endfor %}</ul>
+  <button class="btn main" id="installbtn" hidden>Install app</button>
+</section>
+
+<aside id="install" hidden>
+  <img src="{{ url_for('static', filename='icons/icon-192.png') }}" alt="" width="44" height="44">
+  <div><b>Install {{ campus.name }}</b><span id="installtxt">Open it from your home screen, even offline.</span></div>
+  <button class="btn main" id="installgo">Install</button>
+  <button class="icon-btn" id="installno" aria-label="Not now"><svg viewBox="0 0 24 24" class="ic"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+</aside>
+
+<section id="explore" class="panel" hidden aria-label="Explore"></section>
+<section id="layers" class="panel" hidden aria-label="Layers"></section>
+
+<section id="sheet" hidden aria-live="polite"></section>
+
+<nav id="tabs" aria-label="Main">
+  <button class="tab" data-t="explore" aria-pressed="false">
+    <span class="pill"><svg viewBox="0 0 24 24" class="ic"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+    <span class="tl">Explore</span>
+  </button>
+  <button class="tab" data-t="go" aria-pressed="false">
+    <span class="pill"><svg viewBox="0 0 24 24" class="ic"><path d="M12 2.5 21.5 12 12 21.5 2.5 12Z"/><path d="M8.5 14v-2.5A1.5 1.5 0 0 1 10 10h5M13 7.5l2.5 2.5L13 12.5"/></svg></span>
+    <span class="tl">Directions</span>
+  </button>
+  <button class="tab" data-t="layers" aria-pressed="false">
+    <span class="pill"><svg viewBox="0 0 24 24" class="ic"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span>
+    <span class="tl">Layers</span>
+  </button>
+</nav>
+<div id="toast" role="status" hidden></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{{ url_for('static', filename='app.js') }}?v=3"></script>
+</body>
+</html>

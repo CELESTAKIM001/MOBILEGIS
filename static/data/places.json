@@ -1,0 +1,404 @@
+{
+"categories":{
+"academic":"Academic",
+"hostels":"Hostels",
+"services":"Services",
+"sports":"Sports",
+"parking":"Parking",
+"farm":"Farm"
+},
+"places":[
+{
+"id":1,
+"name":"ADMAT",
+"cat":"academic",
+"lat":-0.398999,
+"lon":36.961444
+},
+{
+"id":2,
+"name":"Academic Block",
+"cat":"academic",
+"lat":-0.39911,
+"lon":36.962973
+},
+{
+"id":3,
+"name":"Civil Lab",
+"cat":"academic",
+"lat":-0.399227,
+"lon":36.962029
+},
+{
+"id":4,
+"name":"ITOHM",
+"cat":"academic",
+"lat":-0.397703,
+"lon":36.960087
+},
+{
+"id":5,
+"name":"Lecture Room",
+"cat":"academic",
+"lat":-0.391874,
+"lon":36.957912
+},
+{
+"id":6,
+"name":"Resource Centre",
+"cat":"academic",
+"lat":-0.397828,
+"lon":36.961156
+},
+{
+"id":7,
+"name":"School of Business",
+"cat":"academic",
+"lat":-0.392481,
+"lon":36.958161
+},
+{
+"id":8,
+"name":"School of Engineering",
+"cat":"academic",
+"lat":-0.399082,
+"lon":36.962815
+},
+{
+"id":9,
+"name":"Semiconductor Lab",
+"cat":"academic",
+"lat":-0.39925,
+"lon":36.96205
+},
+{
+"id":10,
+"name":"Water Lab",
+"cat":"academic",
+"lat":-0.399353,
+"lon":36.961533
+},
+{
+"id":11,
+"name":"Workshop",
+"cat":"academic",
+"lat":-0.390934,
+"lon":36.957924
+},
+{
+"id":12,
+"name":"Conservancy",
+"cat":"farm",
+"lat":-0.388878,
+"lon":36.959354
+},
+{
+"id":13,
+"name":"DeKUT Park",
+"cat":"farm",
+"lat":-0.398956,
+"lon":36.966455
+},
+{
+"id":14,
+"name":"Farm House",
+"cat":"farm",
+"lat":-0.40199,
+"lon":36.971402
+},
+{
+"id":15,
+"name":"Farm Offices",
+"cat":"farm",
+"lat":-0.405043,
+"lon":36.968224
+},
+{
+"id":16,
+"name":"Green Houses",
+"cat":"farm",
+"lat":-0.404928,
+"lon":36.969203
+},
+{
+"id":17,
+"name":"Pig Sty",
+"cat":"farm",
+"lat":-0.405749,
+"lon":36.967905
+},
+{
+"id":18,
+"name":"Pump House",
+"cat":"farm",
+"lat":-0.406448,
+"lon":36.962888
+},
+{
+"id":19,
+"name":"Shade",
+"cat":"farm",
+"lat":-0.401131,
+"lon":36.974342
+},
+{
+"id":20,
+"name":"Batian Hostel",
+"cat":"hostels",
+"lat":-0.393411,
+"lon":36.959301
+},
+{
+"id":21,
+"name":"Hostel 84",
+"cat":"hostels",
+"lat":-0.392146,
+"lon":36.960317
+},
+{
+"id":22,
+"name":"Hostel 87",
+"cat":"hostels",
+"lat":-0.391945,
+"lon":36.959603
+},
+{
+"id":23,
+"name":"Nyandarua Hostel",
+"cat":"hostels",
+"lat":-0.392287,
+"lon":36.959535
+},
+{
+"id":24,
+"name":"Staff Quarters 1",
+"cat":"hostels",
+"lat":-0.393035,
+"lon":36.960938
+},
+{
+"id":25,
+"name":"Staff Quarters 2",
+"cat":"hostels",
+"lat":-0.392862,
+"lon":36.961065
+},
+{
+"id":26,
+"name":"Staff Quarters 3",
+"cat":"hostels",
+"lat":-0.392571,
+"lon":36.96139
+},
+{
+"id":27,
+"name":"Staff Quarters 4",
+"cat":"hostels",
+"lat":-0.392862,
+"lon":36.961743
+},
+{
+"id":28,
+"name":"Staff Quarters 5",
+"cat":"hostels",
+"lat":-0.393251,
+"lon":36.961768
+},
+{
+"id":29,
+"name":"Staff Quarters 6",
+"cat":"hostels",
+"lat":-0.393076,
+"lon":36.961421
+},
+{
+"id":30,
+"name":"Staff Quarters 7",
+"cat":"hostels",
+"lat":-0.393464,
+"lon":36.961475
+},
+{
+"id":31,
+"name":"Staff Quarters 8",
+"cat":"hostels",
+"lat":-0.393464,
+"lon":36.961475
+},
+{
+"id":32,
+"name":"Car Park 1",
+"cat":"parking",
+"lat":-0.397188,
+"lon":36.961109
+},
+{
+"id":33,
+"name":"Car Park 2",
+"cat":"parking",
+"lat":-0.398443,
+"lon":36.961061
+},
+{
+"id":34,
+"name":"Car Park 3",
+"cat":"parking",
+"lat":-0.399109,
+"lon":36.962454
+},
+{
+"id":35,
+"name":"Car Park 4",
+"cat":"parking",
+"lat":-0.392724,
+"lon":36.958551
+},
+{
+"id":36,
+"name":"BCW",
+"cat":"services",
+"lat":-0.39062,
+"lon":36.958419
+},
+{
+"id":37,
+"name":"Cafeteria",
+"cat":"services",
+"lat":-0.398191,
+"lon":36.960018
+},
+{
+"id":38,
+"name":"Freedom Hall",
+"cat":"services",
+"lat":-0.39205,
+"lon":36.958437
+},
+{
+"id":39,
+"name":"Kimathi Primary School",
+"cat":"services",
+"lat":-0.399369,
+"lon":36.957878
+},
+{
+"id":40,
+"name":"Medical Centre",
+"cat":"services",
+"lat":-0.392928,
+"lon":36.960523
+},
+{
+"id":41,
+"name":"New Catering Block",
+"cat":"services",
+"lat":-0.392729,
+"lon":36.959
+},
+{
+"id":42,
+"name":"Old Mess",
+"cat":"services",
+"lat":-0.392752,
+"lon":36.958736
+},
+{
+"id":43,
+"name":"Student Centre",
+"cat":"services",
+"lat":-0.39215,
+"lon":36.960368
+},
+{
+"id":44,
+"name":"University Canteen",
+"cat":"services",
+"lat":-0.393374,
+"lon":36.958776
+},
+{
+"id":45,
+"name":"Yoghurt Plant",
+"cat":"services",
+"lat":-0.390952,
+"lon":36.958286
+},
+{
+"id":46,
+"name":"Baseball Pitch",
+"cat":"sports",
+"lat":-0.395677,
+"lon":36.962026
+},
+{
+"id":47,
+"name":"Football Pitch",
+"cat":"sports",
+"lat":-0.394745,
+"lon":36.960692
+},
+{
+"id":48,
+"name":"Football Pitch 1",
+"cat":"sports",
+"lat":-0.394385,
+"lon":36.95796
+},
+{
+"id":49,
+"name":"Football Pitch 2",
+"cat":"sports",
+"lat":-0.39527,
+"lon":36.960098
+},
+{
+"id":50,
+"name":"Football Pitch 3",
+"cat":"sports",
+"lat":-0.394896,
+"lon":36.960659
+},
+{
+"id":51,
+"name":"Football Pitch A",
+"cat":"sports",
+"lat":-0.394437,
+"lon":36.957969
+},
+{
+"id":52,
+"name":"Hiros Garden",
+"cat":"sports",
+"lat":-0.39669,
+"lon":36.960356
+},
+{
+"id":53,
+"name":"Hockey Pitch 1",
+"cat":"sports",
+"lat":-0.394013,
+"lon":36.959853
+},
+{
+"id":54,
+"name":"Hockey Pitch 2",
+"cat":"sports",
+"lat":-0.396946,
+"lon":36.962036
+},
+{
+"id":55,
+"name":"Netball Pitch",
+"cat":"sports",
+"lat":-0.395453,
+"lon":36.958004
+},
+{
+"id":56,
+"name":"Rugby Pitch",
+"cat":"sports",
+"lat":-0.394322,
+"lon":36.95913
+}
+]
+}
